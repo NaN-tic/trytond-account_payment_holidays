@@ -4,7 +4,7 @@
 import datetime
 from dateutil.relativedelta import relativedelta
 from trytond.transaction import Transaction
-from trytond.pool import Pool, PoolMeta
+from trytond.pool import PoolMeta
 
 __all__ = ['PaymentTermLine']
 
@@ -17,8 +17,7 @@ class PaymentTermLine(metaclass=PoolMeta):
     __name__ = 'account.invoice.payment_term.line'
 
     def next_working_day(self, date):
-        Date = Pool().get('ir.date')
-        year = Date.today().year
+        year = date.year
         holidays = Transaction().context.get('account_payment_holidays')
         if holidays:
             assert isinstance(holidays, list)
