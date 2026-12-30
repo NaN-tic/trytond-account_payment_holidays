@@ -157,3 +157,15 @@ msgstr "Septiembre"
 msgctxt "view:party.payment.holidays:"
 msgid "Payment Holidays"
 msgstr "Períodos de carencia"
+
+msgctxt "field:party.payment.holidays,rec_name:"
+msgid "Record Name"
+msgstr "Nombre del registro"
+
+msgctxt "model:account.invoice,string:"
+msgid "Account Invoice"
+msgstr "Factura"
+
+msgctxt "model:party.payment.holidays,string:"
+msgid "Party Payment Holidays"
+msgstr "Períodos de carencia"
